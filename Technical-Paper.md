@@ -1,5 +1,11 @@
 
+## About
 This project was completed for Elias Khattar’s capstone project, wherein a mobile app was to be created. This goal for this app was to connect colleagues within an organization by means of searching for colleagues with specific skills and by providing the user with the ability to see the contact information of said colleagues. 
+
+## Tools
+* Programming language: Java
+* IDE: Android Studio https://developer.android.com/studio/
+* Build tool: Gradle
 
 ## Architecture
 
@@ -16,7 +22,7 @@ Firebase is also used for authentication due to time restrictions and simplicity
 
 ## Android
 
-As for the Android application, I followed an MVVM (Model, View, ViewModel) approach and programmed the app with Java. The subsequent sections can all be found within the directory `java/com.example.capstone_code (main)`. 
+As for the Android application, I followed an MVVM (Model, View, ViewModel) approach and programmed the app with Java. The subsequent sections can all be found within the directory `java/com.example.capstone_code (main)`. Further explanations of the methods used within each class can be found in the javadoc comments above each method.
 
 ### Firebase Helper
 
