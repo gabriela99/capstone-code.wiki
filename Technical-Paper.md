@@ -1,9 +1,9 @@
 
 This project was completed for Elias Khattar’s capstone project, wherein a mobile app was to be created. This goal for this app was to connect colleagues within an organization by means of searching for colleagues with specific skills and by providing the user with the ability to see the contact information of said colleagues. 
 
-### Architecture
+## Architecture
 
-Diagram*
+![Reto architecture](https://raw.githubusercontent.com/gabriela99/capstone-code/master/documentation/Screenshot%202019-11-22%20at%2009.39.31.png)
 
 ## Database
 ### Firebase
@@ -39,16 +39,22 @@ The Model holds the variables, as well as a constructor, getters, and setters fo
 The ViewModel is the major part of this Android app. To explain it, I will follow the Lifecycle of the app. To begin, `LoginActivity.java` is launched. This occurs due to the `<intent-filter>` being placed within LoginActivity’s section in `AndroidManifest.xml`. 
 
 ProfileActivity.java
+
 ColleagueProfileActivity.java
+
 RegisterActivity.java
+
 SettingsActivity.java 
+
 UserListActivity.java 
 
 Last, but also least importantly, there is `SensorActivity.java`. This Activity is rather unrelated to the rest of the app. It is mainly to capture and display information from the builtin accelerometer, and is done purely for the Mobile Dev module. 
 
 ### View
 
+The `view` directory is composed of `UsersAdapter.java` and `UserItemView.java`. 
 
+However, the View of the MVVM structure for this project mainly exists as XML files which I will discuss in the following section.
 
 ### XML
 
