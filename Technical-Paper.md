@@ -6,6 +6,7 @@ This project was completed for Elias Khattar’s capstone project, wherein a mob
 * Programming language: Java
 * IDE: Android Studio https://developer.android.com/studio/
 * Build tool: Gradle
+* Database: Firebase Realtime Database 
 
 ## Architecture
 
