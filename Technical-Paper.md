@@ -4,9 +4,16 @@ This project was completed for Elias Khattar’s capstone project, wherein a mob
 
 ## Tools
 * Programming language: Java
+  * Language could have been Java, Kotlin, or Flutter
+  * Java was selected due to an online course I had taken over the summer + guidance from a professor with Java knowledge
 * IDE: Android Studio https://developer.android.com/studio/
+  * This was selected due to the project having to be an android app
 * Build tool: Gradle
+  * Build tool could have been Gradle or Maven
+  * Gradle is preferred over Maven by Google 
+  * Gradle is much faster, which made a huge difference while developing and testing the UI with an emulator
 * Database: Firebase Realtime Database 
+  * Firebase was selected due to time constraints
 
 ## Architecture
 
