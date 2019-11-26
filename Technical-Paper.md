@@ -13,7 +13,7 @@ This project was completed for Elias Khattar’s capstone project, wherein a mob
   * Gradle is preferred over Maven by Google 
   * Gradle is much faster, which made a huge difference while developing and testing the UI with an emulator
 * Database: Firebase Realtime Database 
-  * Firebase was selected due to time constraints
+  * Firebase was selected due to the project time constraint and the simplicity of the database setup
 
 ## Architecture
 
