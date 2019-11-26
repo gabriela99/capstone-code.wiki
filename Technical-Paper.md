@@ -68,7 +68,11 @@ Last, but also least importantly, there is `SensorActivity.java`. This Activity 
 
 ### View
 
-The `view` directory is composed of `UsersAdapter.java` and `UserItemView.java`. 
+The `view` directory is composed of `UserItemView.java` and `UsersAdapter.java`. Both contribute to the recycler view found in `UserListActivity.java`. 
+
+`UserItemView.java` sets the layout of the items (each user in the user list), by taking the views from XML and binding them to the respective fields from the model by means of `.setText()` and their key.  
+
+`UsersAdapter.java` builds upon the holder created in `UserItemView.java` by redirecting the user to the corresponding `ColleagueProfileActivity.java` page when a particular user is clicked on. This class also ensures the user list is updated after a search is completed on the user list page, and returns the amount of items exist in the recycler view in order to properly render the user list. 
 
 However, the View of the MVVM structure for this project mainly exists as XML files which I will discuss in the following section.
 
