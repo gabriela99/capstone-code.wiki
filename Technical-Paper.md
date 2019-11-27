@@ -29,7 +29,7 @@ Firebase is also used for authentication due to time restrictions and simplicity
 
 ## Android
 
-As for the Android application, I followed an MVVM (Model, View, ViewModel) approach and programmed the app with Java. The subsequent sections can all be found within the directory `main/java/com.example.capstone_code`. Further explanations of the methods used within each class can be found in the Javadoc comments above each method.
+As for the Android application, I followed an MVVM (Model, View, ViewModel) approach and programmed the app with Java. It is not implemented in the recommended way as Firebase is still coupled with the Activities in some cases and to properly implement it would not be possible within the time span. The subsequent sections can all be found within the directory `main/java/com.example.capstone_code`. Further explanations of the methods used within each class can be found in the Javadoc comments above each method.
 
 ### Firebase Helper
 
@@ -49,7 +49,7 @@ The Model holds the variables, as well as a constructor, getters, and setters fo
 
 ### ViewModel
 
-The ViewModel is the major part of this Android app. To explain it, I will follow the Lifecycle of the app. To begin, `LoginActivity.java` is launched. This occurs due to the `<intent-filter>` being placed within LoginActivity’s section in `AndroidManifest.xml`. 
+The ViewModel is the major part of this Android app. It holds and prepares the data for the user interface. To explain it, I will follow the Lifecycle of the app. To begin, `LoginActivity.java` is launched. This occurs due to the `<intent-filter>` being placed within LoginActivity’s section in `AndroidManifest.xml`. 
 
 In particular, `LoginActivity.java` checks to see if there is already a logged in user from the previous state, and if not then they can input their `email` and `password` to be redirected to the user list. 
 
